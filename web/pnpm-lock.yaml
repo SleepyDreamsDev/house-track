@@ -14,6 +14,7 @@ overrides:
   postcss-selector-parser@<6.1.6: '>=6.1.6 <7.0.0'
   '@babel/core@<7.29.6': '>=7.29.6 <8.0.0'
   baseline-browser-mapping@<2.11.0: '>=2.11.0 <3.0.0'
+  minimatch@>=7.0.0 <11.0.8: ^11.0.8
 
 importers:
 
